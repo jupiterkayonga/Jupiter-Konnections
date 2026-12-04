@@ -6,6 +6,7 @@ import Listing from '../components/Listing.astro';
 import PhotoViewer from '../components/PhotoViewer.astro';
 import SocialLinks from '../components/SocialLinks.astro';
 import StoryCard from '../components/StoryCard.astro';
+import ReaderInvitation from '../components/ReaderInvitation.astro';
 import SouthAmericaJourney from '../components/SouthAmericaJourney.astro';
 import DestinationChapter from '../components/DestinationChapter.astro';
 import CountryJourney from '../components/CountryJourney.astro';
@@ -28,6 +29,8 @@ const path = Astro.params.path || '';
 const entries = await getCollection('entries');
 const entry = entries.find(e => e.data.slug === path);
 const isPhotoEssay = entry?.data.kind === 'project';
+// Preserve existing in-article invitations rather than adding a second one.
+const hasContactInvitation = !!entry && /\/contact\/|mailto:hello@jupiterkonnections\.com/i.test(entry.body || '');
 const isIndiaArticle = !!entry && indiaArticleSlugs.includes(entry.data.slug);
 const isTanzaniaArticle = entry?.data.destination === 'tanzania';
 const connectedEntries = (slugs: string[]) => slugs.map(slug => {
@@ -99,6 +102,7 @@ const breadcrumbItems = entry ? [
       {entry.data.status === 'draft' ? <div class="archive-note"><p>This article is a working draft. The route and trip details are being checked against my photographs and memories.</p></div> : entry.data.status === 'recovered' ? <div class="archive-note"><p>This {isPhotoEssay ? 'photo essay' : 'story'} has been restored from {entry.data.source?.includes('quarkexpeditions.com') ? 'its original publication on Quark Expeditions' : 'the original website'}. {!isPhotoEssay && ' Travel details reflect its original publication.'}{!entry.data.image && ' Photographs will be added later.'}</p></div> : entry.data.status === 'pending' ? <div class="archive-note"><p>The full text of this page is still being restored. <a href={entry.data.source} target="_blank" rel="noopener noreferrer">View the archived version ↗︎</a></p></div> : null}
       {['travel-to-antarctica', 'from-rwanda-to-antarctica'].includes(entry.data.slug) && <AntarcticExpedition />}
       {Content && <Content />}
+      {!hasContactInvitation && <ReaderInvitation photography={isPhotoEssay} />}
       {entry.data.destination === 'cuba' && <CubaConnections entries={entries} current={entry.data.slug} />}
       {companions.length > 0 && <nav class="companion-stories" aria-label={isPhotoEssay ? 'Read the connected stories' : 'Explore the connected photo essays'}><p class="eyebrow">{isPhotoEssay ? 'The stories behind the photographs' : 'Through the lens'}</p><ul>{companions.map(story => <li><a href={`/${story.data.slug}/`}>{story.data.title} <span aria-hidden="true">→</span></a></li>)}</ul></nav>}
       <p><a href={`/destinations/${entry.data.destination === 'elsewhere' ? '' : entry.data.destination + '/'}`}>Continue exploring →</a></p>
