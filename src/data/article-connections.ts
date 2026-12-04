@@ -18,6 +18,7 @@ export const relatedArticles: Record<string, string[]> = {
   'from-rwanda-to-antarctica': ['travel-to-antarctica'],
   'iceland-roadtrip-top-camping-and-adventure-routes': ['travel-to-antarctica', 'the-wonders-of-the-world-a-journey-of-wonder-and-discovery'],
   'the-wonders-of-the-world-a-journey-of-wonder-and-discovery': ['rajasthan-travel', '10-things-to-do-in-jaipur', 'iceland-roadtrip-top-camping-and-adventure-routes'],
+  'the-art-of-taking-the-detour': ['iceland-roadtrip-top-camping-and-adventure-routes', 'todo-bien-en-habana'],
   'quarantine-diaries': ['from-rwanda-to-antarctica'],
 };
 

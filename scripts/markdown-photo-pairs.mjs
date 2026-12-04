@@ -15,7 +15,7 @@ export default {
       if (content.length < 1 || !content.every(child => child.type === 'element' && child.tagName === 'img')) return;
       const feature = content.length === 1;
       const gallery = content.length > 2;
-      const recovered = !feature && content.every(image => String(imageProperties(image).src || '').match(/iceland-recovered-|cuba-journey-|cuban-passion-|habana-running-|kilimanjaro-|zanzibar-|antarctica-expedition-|india-festivals-|almendrones-|faces-india-|experiencing-holi-/)); 
+      const recovered = !feature && content.every(image => String(imageProperties(image).src || '').match(/detour-|iceland-recovered-|cuba-journey-|cuban-passion-|habana-running-|kilimanjaro-|zanzibar-|antarctica-expedition-|india-festivals-|almendrones-|faces-india-|experiencing-holi-/));
       const skutafoss = content.length === 4 && content.every(image => /iceland-recovered-(05|01|12|11)/.test(String(imageProperties(image).src || '')));
       const tallPair = content.length === 2 && content.every(image => /kilimanjaro-fullmoon-(moorland|senecios)|cuba-journey-portrait-/.test(String(imageProperties(image).src || '')));
       const portraitGallery = content.length > 1 && content.every(image => /faces-india-portrait-|almendrones-detail-|cuba-journey-portrait-|cuban-passion-boxing(?:-portrait-|(?:-red-gloves)?\.jpg)/.test(String(imageProperties(image).src || '')));

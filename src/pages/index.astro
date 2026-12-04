@@ -10,6 +10,8 @@ const select = (slugs: string[]) => slugs.map(slug => entries.find(e => e.data.s
 const featuredDestinations = ['tanzania', 'india', 'cuba', 'iceland', 'peru', 'antarctica'].map(slug => destinations.find(destination => destination.slug === slug)!).filter(Boolean);
 const guides = select(['travel-to-zanzibar', 'climbing-mount-kilimanjaro']);
 const stories = select(['todo-bien-en-habana', 'kilimanjaro-full-moon-climb', 'from-rwanda-to-antarctica', 'festivals-from-india-my-journey-in-traditions-and-celebrations']);
+const inFocus = select(['the-art-of-taking-the-detour'])[0];
+if (!inFocus) throw new Error('Missing published In Focus article');
 const photoEssays = select(['portfolio/almendrones', 'portfolio/cuban-sports', 'portfolio/faces-of-india']);
 ---
 <Base>
@@ -18,9 +20,9 @@ const photoEssays = select(['portfolio/almendrones', 'portfolio/cuban-sports', '
     <h1>Places, people<span class="hero-amp"> &</span><br />the stories <em>between.</em></h1>
     <div class="hero-bottom"><div class="hero-intro"><p>I’m Jupiter. A storyteller and explorer at heart.<br />Join me on a journey through the world’s colours,<br class="desktop-break" /> cultures, and the people who bring it to life.</p><a href="/journal/" class="button">Explore the journal <span aria-hidden="true"><ArrowIcon /></span></a></div><div class="hero-stamp" aria-hidden="true"><span>JUPITER KONNECTIONS</span><svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="43"/><ellipse cx="50" cy="50" rx="19" ry="43"/><ellipse cx="50" cy="50" rx="43" ry="17"/><path d="M7 50h86M50 7v86"/></svg><span>LET’S EXPLORE TOGETHER</span></div></div>
   </section>
-  <section class="featured wrap" aria-labelledby="cuba-feature-heading">
-    <div class="feature-media"><a href="/destinations/cuba/" aria-label="Explore the Cuba stories and photography"><Media title="Cuba / Through the lens" destination="cuba" image="/src/assets/images/almendrones-feature-belair.jpg" alt="Chrome trim and two-tone paint catch the light on a classic American car in Cuba." /></a><span class="photo-index">IN FOCUS — CUBA</span></div>
-    <div class="feature-copy"><p class="eyebrow"><span class="tiny-dot"></span> In focus · Cuba</p><h2 id="cuba-feature-heading">The colours<br />of <em>Cuba.</em></h2><p>An unexpected friendship in Havana. Classic cars full of character. Boxing and baseball through my lens. Explore the stories and photographs from my time in Cuba.</p><a class="text-link" href="/destinations/cuba/">Explore the Cuba collection <span aria-hidden="true"><ArrowIcon /></span></a><span class="feature-coordinate">23° N &nbsp; 82° W</span></div>
+  <section class="featured wrap" aria-labelledby="detour-feature-heading">
+    <div class="feature-media"><a href={`/${inFocus.data.slug}/`} aria-label={`Read ${inFocus.data.title}`}><Media title="France / Autumn detours" destination="france" image={inFocus.data.image} alt={inFocus.data.imageAlt} /></a><span class="photo-index">IN FOCUS · FRANCE</span></div>
+    <div class="feature-copy"><p class="eyebrow"><span class="tiny-dot"></span> In focus · France</p><h2 id="detour-feature-heading">The Art of Taking<br /><em>the Detour.</em></h2><p>A winding road. Old friendships. A different pair of eyes. An autumn campervan journey through Périgord, Corrèze and the Dordogne Valley, and a reminder to leave room for wonder.</p><a class="text-link" href={`/${inFocus.data.slug}/`}>Read the story <span aria-hidden="true"><ArrowIcon /></span></a><span class="feature-coordinate">Périgord · Corrèze · Dordogne / November 2026</span></div>
   </section>
   <section class="section wrap" aria-labelledby="destinations-heading">
     <div class="section-heading"><div><p class="eyebrow">01 / Find your next connection</p><h2 id="destinations-heading">Where shall we <em>go?</em></h2></div><a href="/destinations/" class="text-link">All destinations <ArrowIcon /></a></div>

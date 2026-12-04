@@ -276,3 +276,22 @@ html.photo-viewer-open{overflow:hidden;scrollbar-gutter:stable}
 @media(min-width:761px){
  .sports-collection .prose p.article-photo-pair:has(img[src*="boxing-portrait-"]){aspect-ratio:3/2}
 }
+
+/* One consistent subheading style throughout the detour journal. */
+.detour-article .prose>h2{font-family:var(--serif);font-size:2rem;font-weight:400;line-height:1.2;letter-spacing:-.03em;text-transform:none;margin-top:45px;margin-bottom:22px;text-wrap:pretty}
+@media(max-width:760px){.detour-article .prose>h2{font-size:1.75rem}}
+
+/* A compact orientation note before the personal detour story. */
+.detour-article .prose .detour-route{border-block:1px solid var(--line);padding:20px 0;margin-block:30px;font:14px/1.7 var(--sans);color:var(--muted)}
+.detour-article .prose .detour-route p{font-size:14px;line-height:1.7;margin-bottom:12px}
+.detour-article .prose .detour-route p:last-child{margin-bottom:0}
+.detour-article .prose .detour-route strong{color:var(--ink);font-weight:500}
+
+/* A local vector route map with a readable stop list on small screens. */
+.detour-article .prose .detour-route-map{margin:18px 0 22px}
+.detour-article .prose .detour-route-map img{display:block;width:100%;height:auto}
+.detour-article .prose .detour-route-map figcaption{margin-top:12px;font:13px/1.6 var(--sans);color:var(--muted)}
+.detour-article .prose .detour-map-stops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;list-style:none;padding:0;margin:0;font:14px/1.5 var(--sans);color:var(--ink)}
+.detour-article .prose .detour-map-stops li{display:flex;align-items:baseline;gap:10px;margin:0;padding:0}
+.detour-article .prose .detour-map-stops li span{color:var(--orange);min-width:20px;font-variant-numeric:tabular-nums}
+@media(max-width:480px){.detour-article .prose .detour-map-stops{grid-template-columns:1fr}}

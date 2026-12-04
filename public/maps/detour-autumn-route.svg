@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="730" viewBox="0 0 800 730" role="img" aria-labelledby="map-title map-desc">
+<title id="map-title">An autumn detour through southwest France</title>
+<desc id="map-desc">The journey runs from Périgueux to Brive, Treignac, Collonges-la-Rouge, Beaulieu-sur-Dordogne, Autoire and Rocamadour, then west to Sarlat-la-Canéda, Vézac, Domme and La Roque-Gageac. The final four stops appear in a closer geographic inset. Lines connect stops in travel order and do not show exact roads.</desc>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d6d4c9" stroke-width=".6" opacity=".55"/></pattern></defs>
+<rect width="800" height="730" rx="4" fill="#eeeade"/><rect x="20" y="20" width="760" height="690" fill="url(#grid)"/>
+<g font-family="Helvetica,Arial,sans-serif">
+<text x="38" y="48" font-size="13" letter-spacing="2" fill="#66685e">SOUTHWEST FRANCE</text>
+<g transform="translate(742 70)" stroke="#272a23" fill="none"><path d="M0 25V-15M-5-7 0-17 5-7"/><text x="0" y="-26" text-anchor="middle" fill="#272a23" stroke="none" font-size="13">N</text></g>
+<g fill="#a5a598" font-size="16" letter-spacing="3"><text x="125" y="190">PÉRIGORD</text><text x="525" y="215">CORRÈZE</text><text x="675" y="510">LOT</text></g>
+<polyline points="88.9,283.1 449.0,296.7 563.9,85.3 502.0,351.8 583.7,398.2 574.8,468.0 485.9,498.3 309.5,447.6" fill="none" stroke="#c14d2b" stroke-width="3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="88.9" cy="283.1" r="15" fill="#f3f0e8" stroke="#c14d2b" stroke-width="2"/><text x="88.9" y="288.1" text-anchor="middle" font-size="15" font-weight="600" fill="#272a23">1</text>
+<text x="95" y="253" text-anchor="start" font-size="20" fill="#272a23">Périgueux</text>
+<circle cx="449.0" cy="296.7" r="15" fill="#f3f0e8" stroke="#c14d2b" stroke-width="2"/><text x="449.0" y="301.7" text-anchor="middle" font-size="15" font-weight="600" fill="#272a23">2</text>
+<text x="445" y="267" text-anchor="middle" font-size="20" fill="#272a23">Brive</text>
+<circle cx="563.9" cy="85.3" r="15" fill="#f3f0e8" stroke="#c14d2b" stroke-width="2"/><text x="563.9" y="90.3" text-anchor="middle" font-size="15" font-weight="600" fill="#272a23">3</text>
+<text x="564" y="52" text-anchor="middle" font-size="20" fill="#272a23">Treignac</text>
+<circle cx="502.0" cy="351.8" r="15" fill="#f3f0e8" stroke="#c14d2b" stroke-width="2"/><text x="502.0" y="356.8" text-anchor="middle" font-size="15" font-weight="600" fill="#272a23">4</text>
+<text x="527" y="349" text-anchor="start" font-size="20" fill="#272a23">Collonges-la-Rouge</text>
+<circle cx="583.7" cy="398.2" r="15" fill="#f3f0e8" stroke="#c14d2b" stroke-width="2"/><text x="583.7" y="403.2" text-anchor="middle" font-size="15" font-weight="600" fill="#272a23">5</text>
+<text x="748" y="432" text-anchor="end" font-size="20" fill="#272a23">Beaulieu-sur-Dordogne</text>
+<circle cx="574.8" cy="468.0" r="15" fill="#f3f0e8" stroke="#c14d2b" stroke-width="2"/><text x="574.8" y="473.0" text-anchor="middle" font-size="15" font-weight="600" fill="#272a23">6</text>
+<text x="610" y="477" text-anchor="start" font-size="20" fill="#272a23">Autoire</text>
+<circle cx="485.9" cy="498.3" r="15" fill="#f3f0e8" stroke="#c14d2b" stroke-width="2"/><text x="485.9" y="503.3" text-anchor="middle" font-size="15" font-weight="600" fill="#272a23">7</text>
+<text x="484" y="528" text-anchor="middle" font-size="20" fill="#272a23">Rocamadour</text>
+<circle cx="309.5" cy="447.6" r="15" fill="#f3f0e8" stroke="#c14d2b" stroke-width="2"/><text x="309.5" y="452.6" text-anchor="middle" font-size="15" font-weight="600" fill="#272a23">8</text>
+<text x="285" y="425" text-anchor="end" font-size="20" fill="#272a23">Sarlat &amp; valley</text>
+<path d="M38 545H762" stroke="#c1beb0"/>
+<text x="38" y="583" font-size="14" letter-spacing="1.5" fill="#66685e">A CLOSER LOOK</text>
+<text x="38" y="616" font-size="25" font-family="Georgia,serif" fill="#272a23">The Dordogne Valley</text>
+<text x="38" y="645" font-size="14" fill="#66685e">Final stops · enlarged scale</text>
+<polyline points="557.1,565.0 504.5,643.8 554.6,686.8 524.2,655.3" fill="none" stroke="#c14d2b" stroke-width="2.5" stroke-dasharray="5 4"/>
+<circle cx="557.1" cy="565.0" r="12" fill="#f3f0e8" stroke="#c14d2b" stroke-width="2"/><text x="557.1" y="570.0" text-anchor="middle" font-size="15" font-weight="600" fill="#272a23">8</text>
+<text x="595" y="570" text-anchor="start" font-size="16" fill="#272a23">Sarlat-la-Canéda</text>
+<circle cx="504.5" cy="643.8" r="12" fill="#f3f0e8" stroke="#c14d2b" stroke-width="2"/><text x="504.5" y="648.8" text-anchor="middle" font-size="15" font-weight="600" fill="#272a23">9</text>
+<text x="478" y="634" text-anchor="end" font-size="16" fill="#272a23">Vézac</text>
+<circle cx="554.6" cy="686.8" r="12" fill="#f3f0e8" stroke="#c14d2b" stroke-width="2"/><text x="554.6" y="691.8" text-anchor="middle" font-size="15" font-weight="600" fill="#272a23">10</text>
+<text x="590" y="697" text-anchor="start" font-size="16" fill="#272a23">Domme</text>
+<circle cx="524.2" cy="655.3" r="12" fill="#f3f0e8" stroke="#c14d2b" stroke-width="2"/><text x="524.2" y="660.3" text-anchor="middle" font-size="15" font-weight="600" fill="#272a23">11</text>
+<text x="590" y="662" text-anchor="start" font-size="16" fill="#272a23">La Roque-Gageac</text>
+</g></svg>
