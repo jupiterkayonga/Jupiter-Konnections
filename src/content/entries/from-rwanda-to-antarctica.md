@@ -13,7 +13,7 @@ image: "/src/assets/images/rwanda-antarctica-paddleboarding.jpg"
 imageAlt: "Jupiter raises his paddle while stand-up paddleboarding beside blue ice in Antarctica."
 ---
 
-<p><em>By Jupiter Kayonga. Originally published as a guest article on Quark Expeditions on 2 September 2021. Restored from the <a href="https://web.archive.org/web/20260312105619/https://www.quarkexpeditions.com/blog/from-rwanda-to-antarctica">archived publication</a>, with photographs from my expedition. Expedition names and package dates have been corrected using my original booking confirmation.</em></p>
+<p><em>By Jupiter Kayonga. Originally published as a guest article on Quark Expeditions on 2 September 2021. Restored from the <a href="https://web.archive.org/web/20260312105619/https://www.quarkexpeditions.com/blog/from-rwanda-to-antarctica">archived publication</a>, with photographs from my expedition. Expedition names and package dates have been corrected using my original booking confirmation. The original voyage log confirms the shipboard journey ran from 21 January to 2 February 2017.</em></p>
 
 <p>For someone who grew up in Rwanda, East Africa, the notion of visiting Antarctica morphed into a fantasy that intensified each time I contemplated the far-off, ice-covered continent on the world map that hung in my childhood home. That dream became within my grasp when I started travelling for work and began to consume documentaries on expeditions to the 7th Continent by modern-day travellers.</p>
 
@@ -21,7 +21,7 @@ imageAlt: "Jupiter raises his paddle while stand-up paddleboarding beside blue i
 
 <p>The whole process felt like going to another planet, beginning with researching, planning and booking an expedition. Additionally, planning for a trip more than 12 months away and excitedly acquiring the right gear puts you in a heightened state of mind.</p>
 
-<p>My expedition was <strong>Crossing the Circle: From Buenos Aires</strong>, aboard <em>Ocean Endeavour</em>. I booked through Intrepid Travel, in partnership with Quark Expeditions, for 20 January–2 February 2017. From Buenos Aires, we continued to Ushuaia, Argentina, to board the polar ship. My account of the ten-day voyage follows our route across the Drake Passage to the Antarctic Peninsula, across the Antarctic Circle and back to Ushuaia.</p>
+<p>My expedition was <strong>Crossing the Circle: From Buenos Aires</strong>, aboard <em>Ocean Endeavour</em>. I booked through Intrepid Travel, in partnership with Quark Expeditions, for 20 January–2 February 2017. From Buenos Aires, we continued to Ushuaia, Argentina, to board the polar ship. My account of the voyage follows our route across the Drake Passage to the Antarctic Peninsula, across the Antarctic Circle and back to Ushuaia.</p>
 
 ![Ushuaia’s rooftops slope towards the harbour and Beagle Channel.](../../assets/images/rwanda-antarctica-ushuaia.jpg)
 
@@ -84,4 +84,4 @@ imageAlt: "Jupiter raises his paddle while stand-up paddleboarding beside blue i
 <aside class="article-related" aria-label="The wider South America journey"><p class="eyebrow">Before and after Antarctica</p><p>This expedition was part of a longer journey through <a href="/destinations/argentina/">Iguazú, Buenos Aires and Ushuaia in Argentina</a>, followed by <a href="/destinations/chile/">Santiago, Valparaíso and Atacama in Chile</a>.</p></aside>
 
 <h2>Continue the journey</h2>
-<aside class="article-related" aria-label="Related Antarctica story"><p class="eyebrow">More from Antarctica</p><h3><a href="/travel-to-antarctica/">Travel to Antarctica: An Unforgettable Journey of Discovery <span aria-hidden="true">→</span></a></h3><p>Explore the full expedition story, with more photographs, wildlife encounters and moments from the journey.</p></aside>
+<aside class="article-related" aria-label="Related Antarctica story"><p class="eyebrow">More from Antarctica</p><h3><a href="/travel-to-antarctica/">My Antarctica Voyage: Crossing the Circle with Quark Expeditions <span aria-hidden="true">→</span></a></h3><p>Follow the voyage day by day using my original expedition log, with landing dates, wildlife records and photographs from the journey.</p></aside>

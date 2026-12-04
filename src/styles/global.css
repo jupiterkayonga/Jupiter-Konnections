@@ -277,6 +277,20 @@ html.photo-viewer-open{overflow:hidden;scrollbar-gutter:stable}
  .sports-collection .prose p.article-photo-pair:has(img[src*="boxing-portrait-"]){aspect-ratio:3/2}
 }
 
+/* The original voyage log becomes a readable day-by-day journal. */
+.prose .voyage-source{font:14px/1.7 var(--sans);padding:22px 24px;background:#e8e2d5;border-left:2px solid var(--orange);margin-block:32px}
+.prose .voyage-source p{font-size:14px;line-height:1.7;margin:0}
+.prose .voyage-contents{font-family:var(--sans);border-block:1px solid var(--line);padding-block:26px;margin-block:36px 48px}
+.prose .voyage-contents ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;list-style:none;padding:0;margin:0 0 22px}
+.prose .voyage-contents li{margin:0;padding:0;border-bottom:1px solid var(--line)}
+.prose .voyage-contents li a{display:block;min-height:70px;padding-block:14px;font-size:15px;line-height:1.5;color:var(--ink);text-decoration:none}
+.prose .voyage-contents li a span{display:block;font-size:13px;color:var(--muted);margin-bottom:5px}
+.prose .voyage-contents a:hover{color:var(--orange)}
+.prose .voyage-planning-link{font-size:14px}
+.prose h2[id^="voyage-day-"]{padding-top:28px;border-top:1px solid var(--line);scroll-margin-top:28px;text-wrap:pretty}
+.prose .voyage-date{font:14px/1.5 var(--sans);color:var(--orange);margin-top:-8px;margin-bottom:24px}
+@media(max-width:600px){.prose .voyage-contents ol{grid-template-columns:1fr}.prose .voyage-source{padding:18px}.prose h2[id^="voyage-day-"]{font-size:28px}}
+
 /* One consistent subheading style throughout the detour journal. */
 .detour-article .prose>h2{font-family:var(--serif);font-size:2rem;font-weight:400;line-height:1.2;letter-spacing:-.03em;text-transform:none;margin-top:45px;margin-bottom:22px;text-wrap:pretty}
 @media(max-width:760px){.detour-article .prose>h2{font-size:1.75rem}}

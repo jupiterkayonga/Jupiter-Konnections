@@ -4,8 +4,8 @@ import { antarcticExpedition as trip } from '../data/antarctic-expedition';
 <aside class="expedition-record" aria-label="Confirmed Antarctic expedition details">
   <p class="eyebrow">The expedition · 2017</p>
   <p class="expedition-title">{trip.name}</p>
-  <dl><div><dt>Ship</dt><dd>{trip.ship}</dd></div><div><dt>Package dates</dt><dd><time datetime={trip.startDate}>20 January</time>–<time datetime={trip.endDate}>2 February 2017</time></dd></div><div><dt>Booked through</dt><dd>{trip.bookingCompany}</dd></div><div><dt>Expedition partner</dt><dd>{trip.expeditionPartner}</dd></div></dl>
-  <p class="expedition-note">These are the dates of my booked travel package. My journey account describes a ten-day voyage; the package dates also cover the Buenos Aires departure arrangement.</p>
+  <dl><div><dt>Ship</dt><dd>{trip.ship}</dd></div><div><dt>Voyage dates</dt><dd><time datetime={trip.voyageStartDate}>21 January</time>–<time datetime={trip.voyageEndDate}>2 February 2017</time> · {trip.voyageDays} calendar days</dd></div><div><dt>Logged distance</dt><dd>{trip.distanceNauticalMiles.toLocaleString('en-GB')} nautical miles</dd></div><div><dt>Antarctic Circle</dt><dd><time datetime={trip.circleCrossingDate}>24 January 2017</time> · {trip.circleCrossingTime}</dd></div><div><dt>Package dates</dt><dd><time datetime={trip.startDate}>20 January</time>–<time datetime={trip.endDate}>2 February 2017</time></dd></div><div><dt>Booked through</dt><dd>{trip.bookingCompany}</dd></div><div><dt>Expedition partner</dt><dd>{trip.expeditionPartner}</dd></div></dl>
+  <p class="expedition-note">My original Quark expedition log records the voyage from embarkation in Ushuaia on 21 January to disembarkation on 2 February. The booked package began on 20 January with the Buenos Aires arrangements.</p>
 </aside>
 <style>
 .expedition-record{border-block:1px solid var(--line);padding-block:24px;margin-block:32px 44px}
