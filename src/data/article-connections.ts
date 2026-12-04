@@ -10,6 +10,7 @@ export const relatedArticles: Record<string, string[]> = {
   '10-things-to-do-in-jaipur': ['rajasthan-travel', 'festivals-from-india-my-journey-in-traditions-and-celebrations', 'kumbh-mela'],
   'todo-bien-en-habana': ['eight-days-in-cuba'],
   'eight-days-in-cuba': ['todo-bien-en-habana'],
+  'portfolio/autumn-detours': ['portfolio/almendrones'],
   'portfolio/almendrones': ['portfolio/cuban-sports'],
   'portfolio/cuban-sports': ['portfolio/almendrones'],
   'portfolio/faces-of-india': ['portfolio/experiencing-holi', 'kumbh-mela'],
@@ -24,6 +25,8 @@ export const relatedArticles: Record<string, string[]> = {
 
 // Cross-format connections appear as clearly labelled text links, separate from cards.
 export const companionArticles: Record<string, string[]> = {
+  'the-art-of-taking-the-detour': ['portfolio/autumn-detours'],
+  'portfolio/autumn-detours': ['the-art-of-taking-the-detour'],
   'portfolio/faces-of-india': ['festivals-from-india-my-journey-in-traditions-and-celebrations'],
   'portfolio/experiencing-holi': ['festivals-from-india-my-journey-in-traditions-and-celebrations'],
   'festivals-from-india-my-journey-in-traditions-and-celebrations': ['portfolio/experiencing-holi', 'portfolio/faces-of-india'],
