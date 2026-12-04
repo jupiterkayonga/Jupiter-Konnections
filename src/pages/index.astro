@@ -9,7 +9,7 @@ const entries = await getCollection('entries');
 const select = (slugs: string[]) => slugs.map(slug => entries.find(e => e.data.slug === slug)!).filter(entry => entry && !['draft', 'pending'].includes(entry.data.status));
 const featuredDestinations = ['tanzania', 'india', 'cuba', 'iceland', 'peru', 'antarctica'].map(slug => destinations.find(destination => destination.slug === slug)!).filter(Boolean);
 const guides = select(['travel-to-zanzibar', 'climbing-mount-kilimanjaro']);
-const stories = select(['todo-bien-en-habana', 'kilimanjaro-full-moon-climb', 'from-rwanda-to-antarctica', 'festivals-from-india-my-journey-in-traditions-and-celebrations']);
+const stories = select(['travel-to-antarctica', 'todo-bien-en-habana', 'kilimanjaro-full-moon-climb', 'festivals-from-india-my-journey-in-traditions-and-celebrations']);
 const inFocus = select(['the-art-of-taking-the-detour'])[0];
 if (!inFocus) throw new Error('Missing published In Focus article');
 const photoEssays = select(['portfolio/autumn-detours', 'portfolio/almendrones', 'portfolio/cuban-sports']);
