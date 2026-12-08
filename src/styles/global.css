@@ -309,3 +309,7 @@ html.photo-viewer-open{overflow:hidden;scrollbar-gutter:stable}
 .detour-article .prose .detour-map-stops li{display:flex;align-items:baseline;gap:10px;margin:0;padding:0}
 .detour-article .prose .detour-map-stops li span{color:var(--orange);min-width:20px;font-variant-numeric:tabular-nums}
 @media(max-width:480px){.detour-article .prose .detour-map-stops{grid-template-columns:1fr}}
+
+/* Keep the About portrait complete at every screen size. */
+.simple-layout .about-portrait.media-natural{aspect-ratio:auto;align-self:start}
+.simple-layout .about-portrait img{display:block;width:100%;height:auto;object-fit:contain}
