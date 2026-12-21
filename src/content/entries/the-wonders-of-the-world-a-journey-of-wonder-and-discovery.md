@@ -48,7 +48,7 @@ Travel Tips and Recommendations</h2>
 ![Jupiter stands outside the Colosseum in Rome.](../../assets/images/wonders-colosseum.jpg)
 
 <h2>The Great Pyramid of Giza: Egypt's Ancient Wonder (2013)</h2>
-<p>The pyramids were part of my <a href="/destinations/egypt/">five-day visit to Egypt</a>.</p>
+<p>I visited the pyramids on a spontaneous forty-eight-hour trip from Dubai in December 2013. Read the story: <a href="/forty-eight-hours-in-egypt/">48 Hours in Egypt: Dubai to the Pyramids of Giza</a>.</p>
 <p>The Great Pyramid of Giza, the oldest and largest of the three pyramids in the Giza complex, is a testament to the architectural brilliance of the ancient Egyptians. Built as tombs for the pharaohs, these pyramids were constructed with incredible precision and mathematical accuracy.</p><p>As you stand before the Great Pyramid, you can’t help but marvel at its sheer size and the intricate craftsmanship that went into its construction. The mysteries surrounding the pyramids, such as the method of construction and the purpose of the intricate passages and chambers within, continue to captivate the imagination of historians and explorers.</p>
 
 ![Jupiter sits looking across the desert towards the Pyramids of Giza.](../../assets/images/wonders-giza-pyramids.jpg)

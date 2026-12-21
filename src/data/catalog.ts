@@ -11,7 +11,7 @@ export const destinations = [
   { slug: 'antarctica', name: 'Antarctica', region: 'The seventh continent', coordinates: '66° S / 67° W', description: 'A Quark Expeditions voyage from 21 January to 2 February 2017, crossing the Antarctic Circle, with extensions in Argentina and Chile bringing the full trip to 22+ days.', tone: 'blue' },
   { slug: 'cambodia', name: 'Cambodia', region: 'Southeast Asia', coordinates: '13° N / 104° E', description: 'A ten-day journey including Angkor Wat, one of the landmarks in my Wonders of the World story.', tone: 'sand' },
   { slug: 'jordan', name: 'Jordan', region: 'Middle East', coordinates: '30° N / 35° E', description: 'A six-day trip to Jordan, including Petra.', tone: 'rose' },
-  { slug: 'egypt', name: 'Egypt', region: 'North Africa', coordinates: '30° N / 31° E', description: 'A five-day trip including the Pyramids of Giza.', tone: 'sand' },
+  { slug: 'egypt', name: 'Egypt', region: 'North Africa', coordinates: '30° N / 31° E', description: 'Forty-eight hours exploring the Pyramids of Giza and Cairo on a short trip from Dubai.', tone: 'sand' },
   { slug: 'china', name: 'China & Hong Kong', region: 'East Asia', coordinates: '40° N / 116° E', description: 'Repeated visits to Beijing and day trips to the Great Wall, alongside journeys to Shanghai and Hong Kong.', tone: 'sage' },
   { slug: 'italy', name: 'Italy', region: 'Southern Europe', coordinates: '42° N / 12° E', description: 'Returning to Rome on several trips and exploring the Colosseum.', tone: 'rose' },
   { slug: 'mexico', name: 'Mexico', region: 'North America', coordinates: '21° N / 87° W', description: 'Two trips to Mexico, with visits to Chichén Itzá, Cancún, Isla Mujeres, Mexico City, Playa del Carmen and Tulum.', tone: 'blue' },

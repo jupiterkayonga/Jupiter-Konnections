@@ -1,5 +1,6 @@
 // Intentional reading paths: a guide, its journey, or closely related work.
 export const relatedArticles: Record<string, string[]> = {
+  'forty-eight-hours-in-egypt': ['the-wonders-of-the-world-a-journey-of-wonder-and-discovery'],
   'climbing-mount-kilimanjaro': ['kilimanjaro-full-moon-climb', 'the-ultimate-zanzibar-travel-guide', 'travel-to-zanzibar'],
   'kilimanjaro-full-moon-climb': ['climbing-mount-kilimanjaro', 'travel-to-zanzibar', 'the-ultimate-zanzibar-travel-guide'],
   'the-ultimate-zanzibar-travel-guide': ['travel-to-zanzibar', 'kilimanjaro-full-moon-climb', 'climbing-mount-kilimanjaro'],
