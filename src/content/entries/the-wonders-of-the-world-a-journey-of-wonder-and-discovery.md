@@ -48,10 +48,10 @@ Travel Tips and Recommendations</h2>
 ![Jupiter stands outside the Colosseum in Rome.](../../assets/images/wonders-colosseum.jpg)
 
 <h2>The Great Pyramid of Giza: Egypt's Ancient Wonder (2013)</h2>
-<p>I visited the pyramids on a spontaneous forty-eight-hour trip from Dubai in December 2013. Read the story: <a href="/forty-eight-hours-in-egypt/">48 Hours in Egypt: Dubai to the Pyramids of Giza</a>.</p>
+<p>I visited the pyramids on a spontaneous 48-hour trip from Dubai in December 2013. Read the story: <a href="/forty-eight-hours-in-egypt/">48 Hours in Egypt: Dubai to the Pyramids of Giza</a>.</p>
 <p>The Great Pyramid of Giza, the oldest and largest of the three pyramids in the Giza complex, is a testament to the architectural brilliance of the ancient Egyptians. Built as tombs for the pharaohs, these pyramids were constructed with incredible precision and mathematical accuracy.</p><p>As you stand before the Great Pyramid, you can’t help but marvel at its sheer size and the intricate craftsmanship that went into its construction. The mysteries surrounding the pyramids, such as the method of construction and the purpose of the intricate passages and chambers within, continue to captivate the imagination of historians and explorers.</p>
 
-![Jupiter sits looking across the desert towards the Pyramids of Giza.](../../assets/images/wonders-giza-pyramids.jpg)
+![Jupiter sits with his arms outstretched facing the Pyramids of Giza beneath an overcast sky.](../../assets/images/giza-pyramids-rooftop-trip-cover.jpg)
 
 <h2>Machu Picchu: The Lost Inca City, Peru (2014)</h2>
 <p>High in the Andes Mountains of Peru, the ancient Inca city of Machu Picchu stands as a testament to the genius of Incan engineering and the splendor of their civilization. Built in the 15th century and hidden from the outside world for centuries, Machu Picchu is a marvel of stone construction and sophisticated urban planning.</p><p>As you wander through the intricate stone terraces, temples, and dwellings, you can’t help but feel a sense of awe and wonder at the sheer beauty and ingenuity of this lost city. The panoramic views of the surrounding mountains and the mist-shrouded ruins create an ethereal atmosphere that transports you back in time.</p>

@@ -59,7 +59,7 @@ export const countryJourneys: Record<string, {
   },
   egypt: {
     title: 'Five days in Egypt.',
-    introduction: 'My five-day trip to Egypt included the Pyramids of Giza, another stop on my journey through the wonders of the world.',
+    introduction: 'My 48-hour trip to Egypt included the Pyramids of Giza, another stop on my journey through the wonders of the world.',
     duration: '5 days',
     stops: [{ place: 'Pyramids of Giza', detail: 'The ancient wonder I came to see' }],
     relatedLandmark: 'the Pyramids of Giza',
