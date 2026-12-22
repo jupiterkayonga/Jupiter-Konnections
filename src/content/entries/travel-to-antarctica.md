@@ -1,5 +1,5 @@
 ---
-title: "Antarctica: Crossing the Circle with Quark Expeditions with Quark Expeditions"
+title: "Antarctica: Crossing the Circle with Quark Expeditions"
 slug: "travel-to-antarctica"
 description: "My day-by-day Antarctic voyage aboard Ocean Endeavour, 21 January–2 February 2017: crossing the Circle, penguin colonies, icebergs and life at sea."
 destination: "antarctica"
