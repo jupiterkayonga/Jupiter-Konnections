@@ -1,5 +1,7 @@
 ---
 import ArrowIcon from '../components/ArrowIcon.astro';
+import { Image } from 'astro:assets';
+import firstCamera from '../assets/images/jupiter-first-camera.jpg';
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import StoryCard from '../components/StoryCard.astro';
@@ -31,6 +33,11 @@ const photoEssays = select(['portfolio/autumn-detours', 'portfolio/almendrones',
   </section>
   <section class="section wrap" aria-labelledby="stories-heading"><div class="section-heading"><div><p class="eyebrow">02 / Stories worth slowing down for</p><h2 id="stories-heading">From the <em>journal.</em></h2></div><a href="/journal/" class="text-link">All stories <ArrowIcon /></a></div><div class="card-grid two">{stories.map((entry, i) => <StoryCard entry={entry} number={`0${i + 1}`} />)}</div></section>
   <section class="section wrap" aria-labelledby="photography-heading"><div class="section-heading"><div><p class="eyebrow">03 / Through the lens</p><h2 id="photography-heading">Stories told in <em>photographs.</em></h2></div><a href="/portfolio/" class="text-link">All photo essays <ArrowIcon /></a></div><div class="card-grid">{photoEssays.map(entry => <StoryCard entry={entry} />)}</div></section>
-  <section class="about-band"><div class="wrap about-inner"><div class="about-symbol" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" aria-hidden="true"><path d="M50 5v90M5 50h90M18 18l64 64M18 82l64-64" /></svg></div><div><p class="eyebrow">The person behind the perspective</p><h2>Everyone has a story.<br />I tell mine through <em>photography.</em></h2><p>Born in Rwanda, based in Paris. My passion began with a camera, a safari, and a curiosity about the people I met. Those connections are still at the heart of every journey.</p><a href="/about/" class="text-link">A little more about me <ArrowIcon /></a></div></div></section>
+  <section class="about-band"><div class="wrap about-inner"><a class="about-photo" href="/about/" aria-label="Read how my passion for photography began"><Image src={firstCamera} alt="Jupiter as a child learning to use a camera with a family friend in Rwanda." format="webp" quality={85} width={800} widths={[360, 480, 640, 800]} sizes="(min-width: 1392px) 393px, (min-width: 761px) 35vw, calc(100vw - 40px)" loading="lazy" decoding="async" /></a><div><p class="eyebrow">The person behind the perspective</p><h2>Everyone has a story.<br />I tell mine through <em>photography.</em></h2><p>Born in Rwanda, based in Paris. My passion began with a camera, a safari, and a curiosity about the people I met. Those connections are still at the heart of every journey.</p><a href="/about/" class="text-link">A little more about me <ArrowIcon /></a></div></div></section>
   <section class="section wrap" aria-labelledby="guides-heading"><div class="section-heading"><div><p class="eyebrow">04 / For the journey ahead</p><h2 id="guides-heading">Plan with <em>perspective.</em></h2></div><a href="/travel-guides/" class="text-link">All travel guides <ArrowIcon /></a></div><div class="card-grid two">{guides.map(entry => <StoryCard entry={entry} />)}</div></section>
 </Base>
+
+<style>
+  .about-photo { display: block; width: 100%; }
+  .about-photo img { display: block; width: 100%; height: auto; }
+</style>
