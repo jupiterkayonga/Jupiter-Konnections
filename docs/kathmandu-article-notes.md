@@ -29,4 +29,4 @@ Next revision priorities:
 - The forty-day trek is a conversation Jupiter remembers, not a recommended duration. No elevation or itinerary-duration advice is included.
 - Initial photo selection: Durbar Square with pigeons as cover, plus eight supporting photographs from the local Kathmandu originals. Optimised WebP copies added; originals unchanged. No mountain-arrival or momo photograph was found in the folder.
 
-The article is saved as a working draft with `ready: false`; factual checks have not been completed in this editing session.
+Jupiter requested homepage Journal placement on 23 December 2026. The article is now marked `published` with `ready: true`. The factual questions above remain editorial follow-ups; homepage placement does not establish that they were independently checked.

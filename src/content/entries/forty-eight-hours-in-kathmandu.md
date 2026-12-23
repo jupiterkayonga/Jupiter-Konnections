@@ -4,8 +4,8 @@ slug: "forty-eight-hours-in-kathmandu"
 description: "A short visa run brought me to Kathmandu. Two days of temple sunsets, spicy momos and old town encounters left me wanting much more of Nepal."
 destination: "nepal"
 kind: "story"
-status: "draft"
-ready: false
+status: "published"
+ready: true
 image: "/src/assets/images/kathmandu-durbar-square-pigeons.webp"
 imageAlt: "Pigeons fly above the temples and people gathered in Kathmandu’s Durbar Square."
 ---
