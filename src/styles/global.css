@@ -313,3 +313,9 @@ html.photo-viewer-open{overflow:hidden;scrollbar-gutter:stable}
 /* Keep the About portrait complete at every screen size. */
 .simple-layout .about-portrait.media-natural{aspect-ratio:auto;align-self:start}
 .simple-layout .about-portrait img{display:block;width:100%;height:auto;object-fit:contain}
+
+/* Kathmandu street gallery: keep the mixed portrait and landscape frames intact. */
+.prose p.article-masonry.article-masonry-seven:has(img[src*="kathmandu-old-town-schoolchildren"]){display:block;columns:3;column-gap:18px;aspect-ratio:auto}
+.prose p.article-masonry.article-masonry-seven:has(img[src*="kathmandu-old-town-schoolchildren"])>:is(img,.photo-trigger){display:block;break-inside:avoid;width:100%;height:auto;aspect-ratio:auto;margin:0 0 18px;overflow:hidden}
+.prose p.article-masonry.article-masonry-seven:has(img[src*="kathmandu-old-town-schoolchildren"])>.photo-trigger>img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+@media(max-width:760px){.prose p.article-masonry.article-masonry-seven:has(img[src*="kathmandu-old-town-schoolchildren"]){columns:1}}

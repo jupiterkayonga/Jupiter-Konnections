@@ -6,7 +6,7 @@ Draft route: /forty-eight-hours-in-kathmandu/
 
 Preserve Jupiter’s conversational voice, humour and direct address. Keep the Tintin childhood memory, visa-run aside, enthusiasm for momos and exchange with children practising English. Include the prayer flags and wooden prayer wheels at Swayambhunath, as requested by Jupiter.
 
-The title “48 Hours in Kathmandu: An Appetiser for Nepal” reflects a personal account rather than a timed itinerary. This was the suggested title in the editorial discussion; it remains editable.
+The title is now “Two Nights in Kathmandu”, following Jupiter’s preference for a shorter, more intriguing title. The description adds the visa run, temple sunsets, momos and old town encounters. The existing URL is retained.
 
 Structure: arrival and childhood connection; first-day sunset at Swayambhunath and dinner; second-day Durbar Square and old town; encounter with the children; departure and wish to return. Avoid repeating the temple visit and square descriptions in the conclusion.
 
@@ -27,6 +27,6 @@ Next revision priorities:
 - Cows are sacred in Nepal, as corrected by Jupiter. Check food terminology and the buffalo-menu wording before publication.
 - Check the historical and cultural descriptions, including the earthquake context, against reliable sources.
 - The forty-day trek is a conversation Jupiter remembers, not a recommended duration. No elevation or itinerary-duration advice is included.
-- Select photographs and write captions from the originals. No cover or image sequence has been selected yet.
+- Initial photo selection: Durbar Square with pigeons as cover, plus eight supporting photographs from the local Kathmandu originals. Optimised WebP copies added; originals unchanged. No mountain-arrival or momo photograph was found in the folder.
 
 The article is saved as a working draft with `ready: false`; factual checks have not been completed in this editing session.
