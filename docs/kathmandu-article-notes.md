@@ -22,7 +22,7 @@ Next revision priorities:
 
 ## Before publication
 
-- Confirm the actual trip year. Instagram publication dates in January 2021 do not establish travel dates.
+- Trip date confirmed by Jupiter: December 2018. Duration: two nights, approximately forty eight hours. Instagram publication dates in January 2021 are not travel dates.
 - Retain the visa run as a past personal experience; do not present it as current immigration advice.
 - Cows are sacred in Nepal, as corrected by Jupiter. Check food terminology and the buffalo-menu wording before publication.
 - Check the historical and cultural descriptions, including the earthquake context, against reliable sources.

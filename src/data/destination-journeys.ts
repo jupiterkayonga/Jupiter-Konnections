@@ -89,10 +89,10 @@ export const countryJourneys: Record<string, {
     relatedLandmark: 'Chichén Itzá',
   },
   nepal: {
-    title: 'Six days in Nepal.',
-    introduction: 'During my time living in India, I also travelled to Nepal for six days, including time in Kathmandu.',
-    duration: '6 days',
-    stops: [{ place: 'Kathmandu', detail: 'Part of my Nepal visit' }],
+    title: 'Two nights in Kathmandu.',
+    introduction: 'In December 2018, during my time living in India, I spent two nights in Kathmandu, exploring Swayambhunath, Durbar Square and the old town.',
+    duration: '2 nights',
+    stops: [{ place: 'Kathmandu', detail: 'December 2018 · Two nights in the city' }],
   },
   'sri-lanka': {
     title: 'A week in southern Sri Lanka.',

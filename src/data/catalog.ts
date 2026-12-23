@@ -15,7 +15,7 @@ export const destinations = [
   { slug: 'china', name: 'China & Hong Kong', region: 'East Asia', coordinates: '40° N / 116° E', description: 'Repeated visits to Beijing and day trips to the Great Wall, alongside journeys to Shanghai and Hong Kong.', tone: 'sage' },
   { slug: 'italy', name: 'Italy', region: 'Southern Europe', coordinates: '42° N / 12° E', description: 'Returning to Rome on several trips and exploring the Colosseum.', tone: 'rose' },
   { slug: 'mexico', name: 'Mexico', region: 'North America', coordinates: '21° N / 87° W', description: 'Two trips to Mexico, with visits to Chichén Itzá, Cancún, Isla Mujeres, Mexico City, Playa del Carmen and Tulum.', tone: 'blue' },
-  { slug: 'nepal', name: 'Nepal', region: 'South Asia', coordinates: '28° N / 85° E', description: 'A six-day visit to Nepal, including Kathmandu, during my time living in India.', tone: 'sage' },
+  { slug: 'nepal', name: 'Nepal', region: 'South Asia', coordinates: '28° N / 85° E', description: 'Two nights in Kathmandu in December 2018, during my time living in India.', tone: 'sage' },
   { slug: 'sri-lanka', name: 'Sri Lanka', region: 'South Asia', coordinates: '06° N / 80° E', description: 'A week in southern Sri Lanka, including Ahangama.', tone: 'blue' },
   { slug: 'vietnam', name: 'Vietnam', region: 'Southeast Asia', coordinates: '21° N / 106° E', description: 'A week in Vietnam, exploring Hanoi and Ha Long Bay.', tone: 'sage' },
   { slug: 'turkey', name: 'Turkey', region: 'Middle East', coordinates: '39° N / 35° E', description: 'A journey to Cappadocia.', tone: 'sand' },

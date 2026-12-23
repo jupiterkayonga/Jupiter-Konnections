@@ -16,7 +16,7 @@ As our plane descended into Kathmandu, I could not help but be mesmerised by the
 
 A window seat, a clear day and those mountains coming into view. It is quite an introduction to Nepal. The Creator really did justice to the Himalayas.
 
-So, Kath! Here I am, after four months living in India, on a short visa run before returning for the next part of my stay. A little administrative detour, with time to explore. Don’t judge me!
+It was December 2018. After four months living in India, here I was in Kathmandu, on a short visa run before returning for the next part of my stay. A little administrative detour, with time to explore. Don’t judge me!
 
 For more from my time in India, come along on my [travels through Rajasthan](/rajasthan-travel/) and my [journey through India’s festivals](/festivals-from-india-my-journey-in-traditions-and-celebrations/).
 
