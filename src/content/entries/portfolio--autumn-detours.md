@@ -1,5 +1,5 @@
 ---
-title: "Dordogne Valley in Autumn: A Photo Journey Through Southwest France"
+title: "Dordogne Valley: An autumn roadtrip through the southwest"
 slug: "portfolio/autumn-detours"
 description: "An autumn photo essay through Périgord, Corrèze and the Dordogne Valley: quiet villages, winding roads and moments of campervan life."
 destination: "france"
