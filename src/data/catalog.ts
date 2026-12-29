@@ -57,4 +57,4 @@ export const socials = [
   { id: 'twitter', name: 'X', url: 'https://twitter.com/jupiterkonnect' },
 ];
 
-export const indiaArticleSlugs = ['festivals-from-india-my-journey-in-traditions-and-celebrations', 'kumbh-mela', 'rajasthan-travel', '10-things-to-do-in-jaipur'];
+export const indiaArticleSlugs = ['festivals-from-india-my-journey-in-traditions-and-celebrations', 'kumbh-mela', 'rajasthan-travel', '10-things-to-do-in-jaipur', 'quarantine-diaries'];

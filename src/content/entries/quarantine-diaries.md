@@ -2,7 +2,7 @@
 title: "Quarantine diaries"
 slug: "quarantine-diaries"
 description: "Reflections from a journey that took an unexpected pause."
-destination: "elsewhere"
+destination: "india"
 kind: "story"
 status: "recovered"
 source: "https://web.archive.org/web/20251207031541id_/https://jupiterkonnections.com/quarantine-diaries/"
@@ -12,6 +12,8 @@ imageAlt: "A man holds glowing red string lights around his face against a dark 
 date: "2020-04-15"
 ---
 
+
+<p><em>Written in Jaipur, India, in April 2020.</em></p>
 
 <h2>Silence !</h2><p>We go through life experiencing and living through episodes of events that enrich our lives. Those episodes, some dark and some bright, make it worth every step of the journey.</p>
 
