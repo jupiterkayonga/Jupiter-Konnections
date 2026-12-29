@@ -310,19 +310,19 @@ html.photo-viewer-open{overflow:hidden;scrollbar-gutter:stable}
 @media(max-width:760px){.detour-article .prose>h2{font-size:1.75rem}}
 
 /* A compact orientation note before the personal detour story. */
-.detour-article .prose .detour-route{border-block:1px solid var(--line);padding:20px 0;margin-block:30px;font:14px/1.7 var(--sans);color:var(--muted)}
-.detour-article .prose .detour-route p{font-size:14px;line-height:1.7;margin-bottom:12px}
-.detour-article .prose .detour-route p:last-child{margin-bottom:0}
-.detour-article .prose .detour-route strong{color:var(--ink);font-weight:500}
+.prose .detour-route{border-block:1px solid var(--line);padding:20px 0;margin-block:30px;font:14px/1.7 var(--sans);color:var(--muted)}
+.prose .detour-route p{font-size:14px;line-height:1.7;margin-bottom:12px}
+.prose .detour-route p:last-child{margin-bottom:0}
+.prose .detour-route strong{color:var(--ink);font-weight:500}
 
 /* A local vector route map with a readable stop list on small screens. */
-.detour-article .prose .detour-route-map{margin:18px 0 22px}
-.detour-article .prose .detour-route-map img{display:block;width:100%;height:auto}
-.detour-article .prose .detour-route-map figcaption{margin-top:12px;font:13px/1.6 var(--sans);color:var(--muted)}
-.detour-article .prose .detour-map-stops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;list-style:none;padding:0;margin:0;font:14px/1.5 var(--sans);color:var(--ink)}
-.detour-article .prose .detour-map-stops li{display:flex;align-items:baseline;gap:10px;margin:0;padding:0}
-.detour-article .prose .detour-map-stops li span{color:var(--orange);min-width:20px;font-variant-numeric:tabular-nums}
-@media(max-width:480px){.detour-article .prose .detour-map-stops{grid-template-columns:1fr}}
+.prose .detour-route-map{margin:18px 0 22px}
+.prose .detour-route-map img{display:block;width:100%;height:auto}
+.prose .detour-route-map figcaption{margin-top:12px;font:13px/1.6 var(--sans);color:var(--muted)}
+.prose .detour-map-stops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;list-style:none;padding:0;margin:0;font:14px/1.5 var(--sans);color:var(--ink)}
+.prose .detour-map-stops li{display:flex;align-items:baseline;gap:10px;margin:0;padding:0}
+.prose .detour-map-stops li span{color:var(--orange);min-width:20px;font-variant-numeric:tabular-nums}
+@media(max-width:480px){.prose .detour-map-stops{grid-template-columns:1fr}}
 
 /* Keep the About portrait complete at every screen size. */
 .simple-layout .about-portrait.media-natural{aspect-ratio:auto;align-self:start}
@@ -333,3 +333,18 @@ html.photo-viewer-open{overflow:hidden;scrollbar-gutter:stable}
 .prose p.article-masonry.article-masonry-seven:has(img[src*="kathmandu-old-town-schoolchildren"])>:is(img,.photo-trigger){display:block;break-inside:avoid;width:100%;height:auto;aspect-ratio:auto;margin:0 0 18px;overflow:hidden}
 .prose p.article-masonry.article-masonry-seven:has(img[src*="kathmandu-old-town-schoolchildren"])>.photo-trigger>img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
 @media(max-width:760px){.prose p.article-masonry.article-masonry-seven:has(img[src*="kathmandu-old-town-schoolchildren"]){columns:1}}
+
+/* Keep gallery edges and gutters aligned across mixed photo orientations. */
+.prose p.article-masonry.article-masonry-natural{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.prose p.article-masonry.article-masonry-natural>:is(img,.photo-trigger){grid-column:span 2;display:block;width:100%;height:auto;aspect-ratio:4/3;overflow:hidden;object-fit:cover;margin:0}
+.prose p.article-masonry.article-masonry-natural>.photo-trigger>img{display:block;width:100%;height:100%;object-fit:cover}
+.prose p.article-masonry.article-masonry-natural>:last-child:nth-child(3n+1){grid-column:1/-1;aspect-ratio:3/2}
+.prose p.article-masonry.article-masonry-natural>:nth-last-child(2):nth-child(3n+1),.prose p.article-masonry.article-masonry-natural>:last-child:nth-child(3n+2){grid-column:span 3}
+.prose p.article-masonry.article-masonry-natural:has(>:nth-child(4):last-child)>:nth-child(n){grid-column:span 3;aspect-ratio:3/2}
+.prose p.article-masonry-natural:has(img[src*="udaipur-lake-palace-dusk"]):has(img[src*="udaipur-lake-through-arches"])>:nth-child(-n+2){grid-column:span 3;aspect-ratio:3/2}
+.prose p.article-masonry-natural:has(img[src*="udaipur-lake-palace-dusk"]):has(img[src*="udaipur-lake-through-arches"])>:nth-child(n+3):nth-child(-n+5){grid-column:span 2;aspect-ratio:2/3}
+.prose p.article-masonry-natural:has(img[src*="udaipur-lake-palace-dusk"]):has(img[src*="udaipur-lake-through-arches"])>:last-child{grid-column:1/-1;aspect-ratio:3/2}
+@media(max-width:760px){
+ .prose p.article-masonry.article-masonry-natural{display:flex;flex-direction:column}
+ .prose p.article-masonry.article-masonry-natural.article-masonry-natural>:is(img,.photo-trigger):nth-child(n),.prose p.article-masonry.article-masonry-natural>.photo-trigger>img{height:auto;aspect-ratio:auto;object-fit:contain}
+}

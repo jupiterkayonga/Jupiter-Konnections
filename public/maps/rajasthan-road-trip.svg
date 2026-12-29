@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="650" viewBox="0 0 800 650" role="img" aria-labelledby="title desc">
+  <title id="title">Six days on the road in India</title>
+  <desc id="desc">Approximate stop locations from New Delhi to Agra, Jaipur, Jodhpur, Ranakpur, Udaipur and Ahmedabad, connected in travel order.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d6d4c9" opacity=".55"/></pattern>
+  </defs>
+  <rect width="800" height="650" rx="4" fill="#eeeade"/>
+  <rect x="20" y="20" width="760" height="610" fill="url(#grid)"/>
+  <g font-family="Helvetica,Arial,sans-serif">
+    <text x="40" y="58" fill="#53564c" font-size="20" letter-spacing="3">NORTHWEST INDIA</text>
+    <g transform="translate(742 87)" stroke="#272a23" fill="none"><path d="M0 22V-12M-6-4 0-13 6-4"/><text y="-23" text-anchor="middle" fill="#272a23" stroke="none" font-size="18">N</text></g>
+    <polyline points="548,105 642,228 430,255 226,315 230,420 258,470 149,580" fill="none" stroke="#a44025" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 10"/>
+    <g fill="#a44025" stroke="#fff9ed" stroke-width="2">
+      <circle cx="548" cy="105" r="17"/><circle cx="642" cy="228" r="17"/><circle cx="430" cy="255" r="17"/><circle cx="226" cy="315" r="17"/><circle cx="230" cy="420" r="17"/><circle cx="258" cy="470" r="17"/><circle cx="149" cy="580" r="17"/>
+    </g>
+    <g fill="#fff" text-anchor="middle" font-size="18" font-weight="bold">
+      <text x="548" y="111">1</text><text x="642" y="234">2</text><text x="430" y="261">3</text><text x="226" y="321">4</text><text x="230" y="426">5</text><text x="258" y="476">6</text><text x="149" y="586">7</text>
+    </g>
+    <g fill="#272a23" font-size="23" font-weight="bold">
+      <text x="575" y="113">New Delhi</text><text x="668" y="235">Agra</text><text x="430" y="295" text-anchor="middle">Jaipur</text><text x="200" y="322" text-anchor="end">Jodhpur</text><text x="203" y="427" text-anchor="end">Ranakpur</text><text x="285" y="477">Udaipur</text><text x="177" y="587">Ahmedabad</text>
+    </g>
+  </g>
+</svg>
