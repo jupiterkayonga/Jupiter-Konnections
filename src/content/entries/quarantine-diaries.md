@@ -7,6 +7,8 @@ kind: "story"
 status: "recovered"
 source: "https://web.archive.org/web/20251207031541id_/https://jupiterkonnections.com/quarantine-diaries/"
 featured: false
+image: "/src/assets/images/quarantine-diaries-cover.webp"
+imageAlt: "A man holds glowing red string lights around his face against a dark background."
 date: "2020-04-15"
 ---
 
