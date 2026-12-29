@@ -16,9 +16,6 @@ imageAlt: "A collage of Jupiter’s journeys to nine world wonders."
 <p>Welcome to my guide on exploring the 9 wonders of the world. It’s a journey full of awe, mystery, and discovery. As a keen traveler, I’m drawn to these famous landmarks. They’ve amazed people like me for centuries.</p><p>Let’s dive into my adventures. Together, we’ll visit the world’s most amazing places. First, we’ll see Egypt’s Pyramids of Giza, standing in their ancient glory. Then, in Jordan, the hidden city of Petra reveals its timeless beauty. Lastly, in India, the Taj Mahal’s artistry will enchant us.</p><p>Join me as we uncover the wonders of the world, one marvel at a time.</p>
 <p>This guide is perfect for anyone who loves history, craves adventure, or seeks cultural richness. I’ll share not just my adventures but also practical tips and insights to help you plan your own memorable trips.</p><p>Ready for an epic adventure? Let’s discover the world’s most extraordinary treasures and unlock the secrets of the 9 wonders together!</p>
 
-
-![Jupiter smiles beside the reflecting pool at the Taj Mahal.](../../assets/images/wonders-jupiter-portrait.jpg)
-
 <h2>Visiting the 9 Wonders:
 Travel Tips and Recommendations</h2>
 <p>I always dreamed of seeing the world’s wonders. Being a flight attendant made it possible.</p><p>At each place, I looked up the best times to go and learned about its history. I had to be smart with my money. Luckily, my job gave me cheaper flights. I still planned a lot to make sure everything went smooth.</p><p>I love learning from documentaries and books. So, I picked places to visit that fit with my work trips. This made my dream and job come together nicely.</p><p>Being flexible was important. I always planned ahead for visas and hotel stays.</p><p>Seeing these wonders changed me. It wasn’t just a trip. I really connected with each place’s story. This adventure made me love our world’s different cultures and histories more.</p><p>Ready to start our journey? Let’s go!</p>
@@ -64,11 +61,14 @@ Travel Tips and Recommendations</h2>
 
 <h2>Angkor Wat: Khmer Temples, 
 Cambodia (2014)</h2>
-<p>Angkor Wat was part of my <a href="/destinations/cambodia/">ten-day Cambodia trip</a>.</p>
+<p>I came to Cambodia for sunrise at Angkor Wat. Read the full story in <a href="/cambodia-angkor-wat/">Cambodia: I Came for Angkor Wat</a>, or explore my <a href="/destinations/cambodia/">Cambodia trip</a>.</p>
 <p>In the green jungles of Cambodia, you’ll find the old city of Angkor and its best part – Angkor Wat. This huge temple, made in the 12th century, is the biggest religious place in the world and shows the best of Khmer building style.</p><p>Walking around, you’ll see amazing carvings and tall towers. The detail and art in every part of this big temple are stunning. It mixes Hindu and Buddhist styles, and there are moats and water around it. This makes it a calm and magical place that’s really special.</p>
 
+![Angkor Wat’s towers and pink sunrise clouds reflected in the pond.](../../assets/images/cambodia-angkor-wat-sunrise.webp)
 ![Jupiter sits facing Angkor Wat across its reflecting pool.](../../assets/images/wonders-angkor-wat.jpg)
 ![Jupiter stands in an intricately carved doorway at Angkor.](../../assets/images/wonders-angkor-doorway.jpg)
+![Stone galleries and a weathered tower surround a grassy courtyard.](../../assets/images/cambodia-angkor-wat-courtyard.webp)
+![Figures with elaborate headdresses carved into a temple wall.](../../assets/images/cambodia-angkor-wat-wall-relief.webp)
 
 <h2>Chichén Itzá: Mayan Temple, 
 Mexico (2010 &amp; 2017)</h2>
@@ -85,19 +85,15 @@ Mexico (2010 &amp; 2017)</h2>
 <p>Continue beyond this landmark with my <a href="/destinations/brazil/">Brazil journey through Rio and Recife</a>.</p>
 
 <h2>Taj Mahal, India (2016 &amp; 2019)</h2>
-<p>My first India trip was a <a href="/destinations/india/">six-day Golden Triangle road trip</a>. I later returned to live in India and made further visits to Agra.</p>
+<p>My first India trip was a <a href="/rajasthan-travel/">six day road trip through the Golden Triangle and Rajasthan</a>. I later returned to <a href="/destinations/india/">live in India</a> and made further visits to Agra.</p>
 <p>The Taj Mahal is a special building, a sign of love that lasts forever. It shows how grand and beautiful the Mughal Empire was. Emperor Shah Jahan built it in the 17th century for his wife Mumtaz Mahal. Made of white marble, it mixes styles from Persia, Islam, and India beautifully.</p><p>When you get near the Taj Mahal, the shining white marble against the blue sky is stunning. The detailed designs, the even gardens, and the water pool make you feel calm and peaceful. Its beauty has touched poets, artists, and travelers from all over, making it a real wonder of building and art.</p>
 
-![Morning light reaches the Taj Mahal beyond its gardens.](../../assets/images/wonders-taj-mahal-morning.jpg)
-![Trees frame the Taj Mahal in the early morning.](../../assets/images/wonders-taj-mahal-gardens.jpg)
-![A close view of the Taj Mahal dome and marble façade in morning light.](../../assets/images/wonders-taj-mahal-dome.jpg)
-
-![The Taj Mahal is framed by the shadowed entrance gateway.](../../assets/images/wonders-taj-mahal-gateway.jpg)
-![A Taj Mahal minaret rises against the early morning sky.](../../assets/images/wonders-taj-mahal-minaret.jpg)
-![An arch frames a Taj Mahal minaret and visitors in the courtyard.](../../assets/images/wonders-taj-mahal-arch.jpg)
-
-![Jupiter takes a selfie beside the Taj Mahal reflecting pool.](../../assets/images/wonders-taj-mahal-selfie.jpg)
-![Jupiter photographs the Taj Mahal beside its reflecting pool.](../../assets/images/wonders-taj-mahal-photographer.jpg)
+![Jupiter sits on a bench at Mehtab Bagh, looking towards the Taj Mahal.](../../assets/images/rajasthan-mehtab-bagh.webp)
+![Jupiter smiles beside the reflecting pool at the Taj Mahal.](../../assets/images/wonders-jupiter-portrait.jpg)
+![The Taj Mahal seen through a shadowed entrance arch.](../../assets/images/rajasthan-taj-gateway.webp)
+![Decorative bands and calligraphy below the Taj Mahal’s marble dome.](../../assets/images/rajasthan-taj-dome-detail.webp)
+![A reflecting pool leads towards the Taj Mahal.](../../assets/images/rajasthan-taj-reflecting-pool.webp)
+![Dark calligraphy runs up a white marble panel at the Taj Mahal.](../../assets/images/rajasthan-taj-calligraphy.webp)
 
 <h2>Conclusion: Unlocking the Magic of the 9 Wonders</h2>
 <p>As we conclude our journey through the nine world wonders, awe fills us. The human ingenuity, creativity, and dedication behind these structures are astounding. Each wonder narrates a story from a bygone era, showcasing our rich history and diverse cultures.</p><p>In one paragraph, we transition from ancient marvels to recent ones. These architectural wonders, standing for millennia or less, remind us of human potential. From the Great Wall’s grandeur to the Taj Mahal’s spirituality, they captivate universally, transcending time and borders.</p><p>In another paragraph, our focus shifts to preservation and appreciation. Let’s commit to safeguarding these wonders for posterity. They symbolize our shared heritage and inspire us, linking past to future.</p><p>Finally, we invite discovery and exploration. Embark on a journey to uncover the secrets of these wonders. Let their beauty, history, and cultural significance captivate you.</p>
