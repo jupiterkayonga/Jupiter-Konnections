@@ -332,8 +332,13 @@ html.photo-viewer-open{overflow:hidden;scrollbar-gutter:stable}
 .prose p.article-masonry:is(.article-masonry-seven:has(img[src*="kathmandu-old-town-schoolchildren"]),.article-masonry-uncropped){display:block;columns:3;column-gap:18px;aspect-ratio:auto}
 .prose p.article-masonry:is(.article-masonry-seven:has(img[src*="kathmandu-old-town-schoolchildren"]),.article-masonry-uncropped)>:is(img,.photo-trigger){display:block;break-inside:avoid;width:100%;height:auto;aspect-ratio:auto;margin:0 0 18px;overflow:hidden}
 .prose p.article-masonry:is(.article-masonry-seven:has(img[src*="kathmandu-old-town-schoolchildren"]),.article-masonry-uncropped)>.photo-trigger>img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
-.prose p.article-masonry.article-masonry-uncropped:has(>:nth-child(5):last-child){columns:2}
-@media(max-width:760px){.prose p.article-masonry:is(.article-masonry-seven:has(img[src*="kathmandu-old-town-schoolchildren"]),.article-masonry-uncropped),.prose p.article-masonry.article-masonry-uncropped:has(>:nth-child(5):last-child){columns:1}}
+/* Angkor: two rows of 3:2 photos beside the square doorway portrait. */
+@media(min-width:761px){
+ .prose p.article-masonry.article-masonry-uncropped:has(img[src*="wonders-angkor-doorway"]){--gallery-gap:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) calc(40% - var(--gallery-gap) / 5);gap:var(--gallery-gap);align-items:stretch}
+ .prose p.article-masonry.article-masonry-uncropped:has(img[src*="wonders-angkor-doorway"])>:is(img,.photo-trigger){margin:0;aspect-ratio:3/2}
+ .prose p.article-masonry.article-masonry-uncropped>:is(img[src*="wonders-angkor-doorway"],.photo-trigger:has(img[src*="wonders-angkor-doorway"])){grid-area:1/3/3/4;align-self:center;aspect-ratio:1}
+}
+@media(max-width:760px){.prose p.article-masonry:is(.article-masonry-seven:has(img[src*="kathmandu-old-town-schoolchildren"]),.article-masonry-uncropped){columns:1}}
 
 /* Keep gallery edges and gutters aligned across mixed photo orientations. */
 .prose p.article-masonry.article-masonry-natural{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
