@@ -96,7 +96,7 @@ const photoEssays = select(['portfolio/autumn-detours', 'portfolio/almendrones',
     display: grid;
     grid-auto-flow: column;
     grid-template-rows: auto auto;
-    grid-auto-columns: minmax(0, calc((100% - 48px) / 3));
+    grid-auto-columns: calc((100% - 48px) / 3);
     gap: 24px;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
