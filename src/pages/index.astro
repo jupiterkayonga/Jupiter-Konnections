@@ -13,6 +13,7 @@ const featuredDestinations = ['tanzania', 'india', 'cuba', 'iceland', 'peru', 'a
 const guides = select(['travel-to-zanzibar', 'climbing-mount-kilimanjaro']);
 const stories = select(['cambodia-angkor-wat', 'forty-eight-hours-in-kathmandu', 'forty-eight-hours-in-egypt', 'travel-to-antarctica']);
 
+const moreStories = select(['todo-bien-en-habana', 'kilimanjaro-full-moon-climb', 'festivals-from-india-my-journey-in-traditions-and-celebrations', 'iceland-roadtrip-top-camping-and-adventure-routes']);
 const inFocus = select(['the-art-of-taking-the-detour'])[0];
 if (!inFocus) throw new Error('Missing published In Focus article');
 const photoEssays = select(['portfolio/autumn-detours', 'portfolio/almendrones', 'portfolio/cuban-sports']);
@@ -34,11 +35,16 @@ const photoEssays = select(['portfolio/autumn-detours', 'portfolio/almendrones',
   <section class="section wrap" aria-labelledby="stories-heading">
     <div class="section-heading"><div><p class="eyebrow">02 / Stories worth slowing down for</p><h2 id="stories-heading">From the <em>journal.</em></h2></div><a href="/journal/" class="text-link">All stories <ArrowIcon /></a></div>
     <div class="journal-controls" data-journal-controls hidden>
-      <button type="button" aria-label="Previous journal article" aria-controls="journal-carousel" data-journal-prev>←</button>
-      <button type="button" aria-label="Next journal article" aria-controls="journal-carousel" data-journal-next>→</button>
+      <button type="button" aria-label="Previous journal column" aria-controls="journal-carousel" data-journal-prev>←</button>
+      <button type="button" aria-label="Next journal column" aria-controls="journal-carousel" data-journal-next>→</button>
     </div>
     <div id="journal-carousel" class="journal-viewport" role="group" aria-label="Journal carousel" tabindex="0">
-      {stories.map((entry, i) => <StoryCard entry={entry} number={`0${i + 1}`} />)}
+      {stories.map((entry, i) => (
+        <div class="journal-column">
+          <StoryCard entry={entry} number={`0${i + 1}`} />
+          {moreStories[i] && <StoryCard entry={moreStories[i]} number={`0${stories.length + i + 1}`} />}
+        </div>
+      ))}
     </div>
   </section>
   <section class="section wrap" aria-labelledby="photography-heading"><div class="section-heading"><div><p class="eyebrow">03 / Through the lens</p><h2 id="photography-heading">Stories told in <em>photographs.</em></h2></div><a href="/portfolio/" class="text-link">All photo essays <ArrowIcon /></a></div><div class="card-grid">{photoEssays.map(entry => <StoryCard entry={entry} />)}</div></section>
@@ -89,6 +95,7 @@ const photoEssays = select(['portfolio/autumn-detours', 'portfolio/almendrones',
   .journal-viewport {
     display: grid;
     grid-auto-flow: column;
+    grid-template-rows: auto auto;
     grid-auto-columns: minmax(0, calc((100% - 48px) / 3));
     gap: 24px;
     overflow-x: auto;
@@ -98,7 +105,13 @@ const photoEssays = select(['portfolio/autumn-detours', 'portfolio/almendrones',
     margin-inline: -8px;
   }
   .journal-viewport:focus-visible { outline: 2px solid var(--orange); }
-  .journal-viewport :global(.story-card) { scroll-snap-align: start; }
+  .journal-column {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 2;
+    min-width: 0;
+    scroll-snap-align: start;
+  }
   @media (max-width: 760px) {
     .journal-viewport { grid-auto-columns: calc((100% - 24px) / 2); }
   }
